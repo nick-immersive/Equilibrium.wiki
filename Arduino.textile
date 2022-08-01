@@ -3,7 +3,8 @@ Info about the arduino and wiring can be found here
 
 
 
-Arduino model used : "Pro Micro ":https://www.amazon.co.uk/KeeYees-ATmega32U4-Development-Microcontroller-Bootloader/dp/B07FQJW2KN/ref=sr_1_3?keywords=arduino+pro+micro&qid=1659373106&sr=8-3
+Arduino model used : "pro micro":https://www.amazon.co.uk/KeeYees-ATmega32U4-Development-Microcontroller-Bootloader/dp/B07FQJW2KN/ref=sr_1_3?keywords=arduino+pro+micro&qid=1659373106&sr=8-3
+
 
 
 Wiring 
