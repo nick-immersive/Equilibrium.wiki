@@ -8,12 +8,13 @@ Arduino model used : Arduino Pro Micro
 
 Wiring 
 
-* PIN 2 - Yellow (DIR)
-* PIN 3 - White (Step)
-* PIN VCC - Green
+*  PIN 2 - Yellow (DIR)
+*  PIN 3 - White (Step)
+*  PIN VCC - Green
 
 Arduino Sketch 
 
+<pre><code>
 //
 // Parse incoming messages consisting of four decimal values followed by a carriage return
 //  Example  "2 10000 6000 6100\n"
@@ -157,5 +158,5 @@ void checkSerial() {
   }
   newData = false;
 }
-
+</code></pre>
 
